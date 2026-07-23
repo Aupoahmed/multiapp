@@ -7,7 +7,7 @@ import config
 import requests
 
 # Switch provider by changing the import line:
-from groq import generate_response
+from hf import generate_response
 # from hf import generate_response 
 
 MATH_SYSTEM = """You are a Math Mastermind.
